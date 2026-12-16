@@ -55,7 +55,7 @@ C99 bootstrap-хост и независимая WASM-цель без C-комп
 <h2>Что нового в 3.15+ / 3.16-dev</h2>
 <div class="grid">
 <div class="card"><h3>Self-host fixpoint в CI</h3><p><code>gen0.c == gen2.c</code> побайтово: <code>more.kenga</code> компилирует сам себя, оба self-test зелёные. Память 20 ГБ → 78 МБ.</p></div>
-<div class="card"><h3>WASM без C</h3><p><code>kenga/emit/wasm.kenga</code> — эмиттер WebAssembly на Kenga, без C-компилятора и C-рантайма; Node/браузер host. Поддержаны i64/f64/str, однородные списки; MLP XOR 2→4→1 учится 4/4 прямо в WASM (~2 КБ, без C). <code>emit-wasm</code> + CI smoke.</p></div>
+<div class="card"><h3>WASM без C</h3><p><code>kenga/emit/wasm.kenga</code> — эмиттер WebAssembly на Kenga, без C-компилятора и C-рантайма; Node/браузер host. Поддержаны i64/f64/str, строки (concat/slice/split/index_of/starts_with/ord/to_str), однородные списки и <code>for x in xs</code>; MLP XOR 2→4→1 учится 4/4, а <code>wasm_report.kenga</code> разбирает текст и печатает отчёт прямо в WASM (~2 КБ, без C). <code>emit-wasm</code> + CI smoke (11 примеров).</p></div>
 <div class="card"><h3>Живые сети и int8</h3><p>Рост нейронов 1→2 на плато, XOR 4/4, drift 0/4→4/4 онлайн; packed int8 7 значений/word: вес-список 22.4→3.2 МБ (7×), RSS 33.3→6.4 MiB.</p></div>
 <div class="card"><h3>Честный бенч</h3><p><a href="https://github.com/GermannM3/kenga-lang/blob/main/docs/BENCH.md">docs/BENCH.md</a>: Iris native 139 мс / 4 MiB vs Python/NumPy/PyTorch/C; победы и поражения без тумана.</p></div>
 <div class="card"><h3>Killer demo</h3><p>Один release-бинарь + <code>kenga_demo.kenga</code>: MLP 4→10→3 на Iris, 147/150 f64 и 147/150 int8, ~1 с, без импортов.</p></div>
