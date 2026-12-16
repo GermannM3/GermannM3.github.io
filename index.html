@@ -30,11 +30,11 @@ footer{padding:30px 0 56px;color:var(--dim);font-size:14px}
 <div class="wrap">
 <h1>Kenga AI — <span>экосистема</span></h1>
 <p class="lead">Язык для людей и нейросетей: самодостаточный компилятор и VM на самом языке,
-маленький C99-хост, встроенные тензоры, autograd, память и события.
+C99 bootstrap-хост и независимая WASM-цель без C-компилятора, встроенные тензоры, autograd, память и события.
 Лёгкие живые агенты — даже на слабом железе.</p>
 <a class="btn primary" href="https://germannm3.github.io/kenga-lang/">Сайт языка</a>
 <a class="btn" href="https://github.com/GermannM3/kenga-lang">Репозиторий</a>
-<a class="btn" href="https://github.com/GermannM3/kenga-lang/releases">Релизы · v3.15.0 (self-host, без Rust)</a>
+<a class="btn" href="https://github.com/GermannM3/kenga-lang/releases">Релизы · v3.15.0: self-host + demo + WASM</a>
 </div>
 </header>
 
@@ -43,7 +43,7 @@ footer{padding:30px 0 56px;color:var(--dim);font-size:14px}
 <h2>Куда идти</h2>
 <div class="grid">
 <div class="card"><h3>Язык и документация</h3><p><a href="https://germannm3.github.io/kenga-lang/">germannm3.github.io/kenga-lang</a> — справочник, примеры, таблица паритета диалектов, быстрый старт.</p></div>
-<div class="card"><h3>Исходники и релизы</h3><p><a href="https://github.com/GermannM3/kenga-lang">github.com/GermannM3/kenga-lang</a> · <a href="https://github.com/GermannM3/kenga-lang/releases">Releases</a> (v3.14: 4 бинарника).</p></div>
+<div class="card"><h3>Исходники и релизы</h3><p><a href="https://github.com/GermannM3/kenga-lang">github.com/GermannM3/kenga-lang</a> · <a href="https://github.com/GermannM3/kenga-lang/releases">Releases</a> (v3.15.0: Linux/Windows/macOS + killer demo + WASM-ассеты).</p></div>
 <div class="card"><h3>Инструменты</h3><p><a href="https://github.com/GermannM3/kenga-grammar">kenga-grammar</a> (подсветка), <a href="https://github.com/GermannM3/KengaIDE">KengaIDE</a>, <a href="https://github.com/GermannM3/KengaOS">KengaOS</a>.</p></div>
 <div class="card"><h3>Модели</h3><p><a href="https://huggingface.co/GermannM">huggingface.co/GermannM</a> — Пророки и энкодеры, обученные на Kenga.</p></div>
 </div>
@@ -52,11 +52,14 @@ footer{padding:30px 0 56px;color:var(--dim);font-size:14px}
 
 <section>
 <div class="wrap">
-<h2>Что нового в 3.14</h2>
+<h2>Что нового в 3.15+ / 3.16-dev</h2>
 <div class="grid">
-<div class="card"><h3>Плотный синтаксис</h3><p>Интерполяция <code>"a${x}b"</code>, деструктуризация <code>let (a,b)=e</code>, тернарник <code>c ? a : b</code>, <code>match</code> по строкам.</p></div>
-<div class="card"><h3>Лёгкий инференс</h3><p><code>stdlib/quant.kenga</code>: int8-квантизация, нативный <code>qdot_i8</code>, пакетный <code>qdot_batch</code> с SIMD-ядром. 1 байт на вес вместо 8.</p></div>
-<div class="card"><h3>Самодостаточность</h3><p>Компилятор на Kenga, self-host, C99-хост ~140 KB, Rust только в legacy-пути releases.</p></div>
+<div class="card"><h3>Self-host fixpoint в CI</h3><p><code>gen0.c == gen2.c</code> побайтово: <code>more.kenga</code> компилирует сам себя, оба self-test зелёные. Память 20 ГБ → 78 МБ.</p></div>
+<div class="card"><h3>WASM без C</h3><p><code>kenga/emit/wasm.kenga</code> — эмиттер WebAssembly на Kenga, без C-компилятора и C-рантайма; Node/браузер host. <code>emit-wasm</code> + CI smoke.</p></div>
+<div class="card"><h3>Живые сети и int8</h3><p>Рост нейронов 1→2 на плато, XOR 4/4, drift 0/4→4/4 онлайн; packed int8 7 значений/word: вес-список 22.4→3.2 МБ (7×), RSS 33.3→6.4 MiB.</p></div>
+<div class="card"><h3>Честный бенч</h3><p><a href="https://github.com/GermannM3/kenga-lang/blob/main/docs/BENCH.md">docs/BENCH.md</a>: Iris native 139 мс / 4 MiB vs Python/NumPy/PyTorch/C; победы и поражения без тумана.</p></div>
+<div class="card"><h3>Killer demo</h3><p>Один release-бинарь + <code>kenga_demo.kenga</code>: MLP 4→10→3 на Iris, 147/150 f64 и 147/150 int8, ~1 с, без импортов.</p></div>
+<div class="card"><h3>Грамматика и редакторы</h3><p>TextMate-грамматика обновлена под текущий синтаксис и builtins; <a href="https://github.com/GermannM3/kenga-grammar">kenga-grammar</a>; VS Marketplace 3.13.0.</p></div>
 </div>
 </div>
 </section>
