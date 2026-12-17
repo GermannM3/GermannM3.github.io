@@ -18,6 +18,9 @@
 - Native Model M0/M1 protocol: https://github.com/GermannM3/kenga-lang/blob/main/docs/KENGA_LANGUAGE_MODEL_M0_M1_PROTOCOL.md
 - Native Model M1 PoC (branch lm-poc-m0-m1): https://github.com/GermannM3/kenga-lang/blob/lm-poc-m0-m1/docs/KENGA_LM_POC_M1.md
 - Native Model M1 results: https://github.com/GermannM3/kenga-lang/blob/lm-poc-m0-m1/docs/KENGA_LM_POC_M1_RESULTS.json
+- Native Model M2 (branch lm-poc-m2): https://github.com/GermannM3/kenga-lang/blob/lm-poc-m2/docs/KENGA_LM_M2.md
+- Native Model M2 results: https://github.com/GermannM3/kenga-lang/blob/lm-poc-m2/docs/KENGA_LM_M2_RESULTS.json
+- Native Model corpus v2 manifest: https://github.com/GermannM3/kenga-lang/blob/lm-poc-m2/docs/KENGA_LM_CORPUS_V2_MANIFEST.json
 - Native Model corpus manifest: https://github.com/GermannM3/kenga-lang/blob/lm-poc-m0-m1/docs/KENGA_LM_CORPUS_MANIFEST.json
 - Stage 5.7 Memory-Driven Learning: https://github.com/GermannM3/kenga-lang/blob/main/docs/GENERAL_AGENT_V4.md
 - Stage 5.7 protocol: https://github.com/GermannM3/kenga-lang/blob/main/docs/MEMORY_DRIVEN_LEARNING_PROTOCOL.md
