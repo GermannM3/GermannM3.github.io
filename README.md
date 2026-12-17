@@ -16,5 +16,8 @@
 - Stage 5.6 protocol: https://github.com/GermannM3/kenga-lang/blob/main/docs/EXPERIENCE_INTELLIGENCE_PROTOCOL.md
 - Stage 5.6 benchmark/parity: https://github.com/GermannM3/kenga-lang/blob/main/docs/GENERAL_AGENT_V3_BENCH.json
 - Native Model M0/M1 protocol: https://github.com/GermannM3/kenga-lang/blob/main/docs/KENGA_LANGUAGE_MODEL_M0_M1_PROTOCOL.md
+- Native Model M1 PoC (branch lm-poc-m0-m1): https://github.com/GermannM3/kenga-lang/blob/lm-poc-m0-m1/docs/KENGA_LM_POC_M1.md
+- Native Model M1 results: https://github.com/GermannM3/kenga-lang/blob/lm-poc-m0-m1/docs/KENGA_LM_POC_M1_RESULTS.json
+- Native Model corpus manifest: https://github.com/GermannM3/kenga-lang/blob/lm-poc-m0-m1/docs/KENGA_LM_CORPUS_MANIFEST.json
 
 Источник правды по языку — репозиторий `kenga-lang`; этот репозиторий только ссылается на него.
