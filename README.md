@@ -19,5 +19,9 @@
 - Native Model M1 PoC (branch lm-poc-m0-m1): https://github.com/GermannM3/kenga-lang/blob/lm-poc-m0-m1/docs/KENGA_LM_POC_M1.md
 - Native Model M1 results: https://github.com/GermannM3/kenga-lang/blob/lm-poc-m0-m1/docs/KENGA_LM_POC_M1_RESULTS.json
 - Native Model corpus manifest: https://github.com/GermannM3/kenga-lang/blob/lm-poc-m0-m1/docs/KENGA_LM_CORPUS_MANIFEST.json
+- Stage 5.7 Memory-Driven Learning: https://github.com/GermannM3/kenga-lang/blob/main/docs/GENERAL_AGENT_V4.md
+- Stage 5.7 protocol: https://github.com/GermannM3/kenga-lang/blob/main/docs/MEMORY_DRIVEN_LEARNING_PROTOCOL.md
+- Stage 5.7 benchmark/parity: https://github.com/GermannM3/kenga-lang/blob/main/docs/GENERAL_AGENT_V4_BENCH.json
+- Stage 5.7 hardware (separate): https://github.com/GermannM3/kenga-lang/blob/main/docs/GENERAL_AGENT_V4_HARDWARE.json
 
 Источник правды по языку — репозиторий `kenga-lang`; этот репозиторий только ссылается на него.
