@@ -12,5 +12,9 @@
 - Stage 5.5 benchmark/memory: https://github.com/GermannM3/kenga-lang/blob/main/docs/GENERAL_AGENT_V2_BENCH.json
 - Stage 5.5 hardware (separate): https://github.com/GermannM3/kenga-lang/blob/main/docs/GENERAL_AGENT_V2_HARDWARE.json
 - Kenga Language Model design (no code): https://github.com/GermannM3/kenga-lang/blob/main/docs/KENGA_LANGUAGE_MODEL.md
+- Stage 5.6 Experience Intelligence: https://github.com/GermannM3/kenga-lang/blob/main/docs/GENERAL_AGENT_V3.md
+- Stage 5.6 protocol: https://github.com/GermannM3/kenga-lang/blob/main/docs/EXPERIENCE_INTELLIGENCE_PROTOCOL.md
+- Stage 5.6 benchmark/parity: https://github.com/GermannM3/kenga-lang/blob/main/docs/GENERAL_AGENT_V3_BENCH.json
+- Native Model M0/M1 protocol: https://github.com/GermannM3/kenga-lang/blob/main/docs/KENGA_LANGUAGE_MODEL_M0_M1_PROTOCOL.md
 
 Источник правды по языку — репозиторий `kenga-lang`; этот репозиторий только ссылается на него.
